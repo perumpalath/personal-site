@@ -5,7 +5,8 @@ Personal website and resume for Avi Perumpalath, live at [perumpalath.com](https
 ## What's here
 
 - `index.html` — the entire site, a single self-contained HTML file with embedded CSS. No framework, no build step.
-- `headshot.jpg` — profile photo used in the sidebar and OG card.
+- `headshot.jpg` — full-size profile photo used in the OG card.
+- `headshot-264.jpg` — small copy used in the sidebar. Regenerate with `sips -Z 264 -s formatOptions 82 headshot.jpg --out headshot-264.jpg`.
 - `og-image.png` — Open Graph preview image shown when the site is shared on LinkedIn, iMessage, Slack, etc.
 - `og-card.html` — source template used to generate `og-image.png` via headless browser screenshot.
 - `CNAME` — points the GitHub Pages deployment to the custom domain.
@@ -13,6 +14,10 @@ Personal website and resume for Avi Perumpalath, live at [perumpalath.com](https
 ## Running locally
 
 Open `index.html` directly in a browser. No server required.
+
+## Printing
+
+`index.html` has print styles, so printing the page or saving it as a PDF gives a one-column resume.
 
 ## Regenerating the OG image
 
